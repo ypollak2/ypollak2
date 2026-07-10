@@ -33,6 +33,10 @@
                                               Building: .... agentic + LLM infrastructure, OSS
 ```
 
+<p align="center">
+  <img src="assets/chuzom-stats.png" alt="chuzom — self-built LLM cost-router: 826x more cost-efficient than Sonnet, 10,152 tasks routed, $210.89 saved" width="760">
+</p>
+
 ### Featured projects
 - [**chuzom**](https://github.com/ypollak2/chuzom) — Cost-routing layer for AI coding agents: routes every task to the cheapest capable model (local Ollama → Codex → Claude) with live savings tracking.
 - [**loophole**](https://github.com/ypollak2/loophole) — Verifier-gated agent swarm: agents work in isolated git worktrees until a verifier command *proves* the goal is done.
