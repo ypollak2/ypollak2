@@ -39,8 +39,8 @@
 - [**llm-router**](https://github.com/ypollak2/llm-router) — Universal, cost-cutting LLM router for AI coding tools (Claude Code, Cursor, Codex, Gemini CLI, Copilot). ⭐ 50
 
 ### GitHub stats
-![Stats](https://github-readme-stats.vercel.app/api?username=ypollak2&show_icons=true&theme=dark&hide_border=true&count_private=true)
-![Top langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ypollak2&layout=compact&theme=dark&hide_border=true)
+![Stats](https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=ypollak2&show_icons=true&theme=dark&hide_border=true&count_private=true)
+![Top langs](https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=ypollak2&layout=compact&theme=dark&hide_border=true)
 ![Streak](https://streak-stats.demolab.com?user=ypollak2&theme=dark&hide_border=true)
 
 ### Connect
