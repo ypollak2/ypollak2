@@ -1,36 +1,36 @@
-<!-- Profile README for github.com/ypollak2  ·  put this in the ypollak2/ypollak2 repo -->
+<!-- Profile README for github.com/ypollak2  ·  lives in the ypollak2/ypollak2 repo -->
 
 ```text
-         .-~-----::.                       yali@pollak ──────────────────────────────
-... ....-=*###%#****++=-:
-  ..:::=*#%%%%@@%%%%%###%#+:                OS ........ macOS · Linux · K8s everywhere
-     :~=+#%@@%%%#***+=--=*%%+-..::::----    Uptime .... 13 yrs in Data, ML & AI Eng.
- .:~~-~=*######***+++=~:::-*%#*===+++===    Host ...... Anaplan — London, UK
-==+~-~=**######*#****+=~-:::=%##+~======    Role ...... Director of AI Engineering
-++-:~+***##########****+=~-:-=%%*+~=====    Shell ..... Vibe Coding // hands-on tech
-+~.~+***#############***+=~-~=#%#*====++
-*:~=+***###########*****++=~~+#@%#+~****    Lang.Prog ....... Python, Java, Scala, TS/JS, Bash
-~-~=+**#############*****+===+#@@@#~+***    Lang.Data ....... Spark, Airflow, Presto, Hadoop
-=~=++**#############*****++==+*%@@@+=*#*    Lang.Store ...... MongoDB, Redis, ElasticSearch
-+=+++**#################*+===++#@@@%=#%%    Cloud ........... AWS, GCP, Kubernetes, Jenkins
-=~+*##%#########%@@@@@@@@%*==+=+@@@@+=**    AI/ML ........... LLMs, Agents, NLP, XGBoost, Keras
-=*@@@@@@@%####%@@@@@@@%%%%%#++==%@@%*+++    Lang.Real ....... English, Hebrew
-~*%@@@@@@@%*###@@@@@@@@@@@%%#+==#%%*##%*
-=#%%@@@@@@@*###@@@@@@@%%%%%##+=+*#*#*#%*   ─ Highlights ────────────────────
-=**#%@@@@@#*%%%%%@@@%%%%#***++=++*+#%#*=    Patents ... 2x USPTO (ML segmentation & prediction)
-+=+#%%%%#**+%%###%%%%%%##**+*++++**##*~=    Award ..... CEO Award, FY23
-+=+*#####*++##**#%%%%%%##**++**+*##*+===    Scale ..... 6 teams · 40+ engineers · 38M+ companies
-++*####%#++####**#@@%%#####*****####*-::    Impact .... +28.5% retention on 24M users @ Viber
-+*###%%@%%%###%%@%@@@@%#######*#%%+~:..
-+###%@@@@@@@@@@@@@@@@@@@%#######%#: ...    ─ Contact ───────────────────────
-~%#%@@@@@@@@@@@@@@@@@@@@%####%%%#*:         Email ....... yali.pollak@gmail.com
- +@%%@@@@%@@@@@@@@@@@@@@%%%%%%%%#*~         LinkedIn .... in/yalipollak
-  *@%@@%##%@@@@@@@%%%%@@%%%@@%@@#*+.        GitHub ...... ypollak2
-   ~%@@###%@@@@@%%%%%%@@@@@@@@@%#*++=-.
--:-~=#@%%##%@@@@@%%%%%@@@@@@@@@%##+*%%*=   ─ GitHub Stats ──────────────────
-*++*+=#@@@@%@@@@@@@@@@@@@@@@@@%%####%@%%    Repos: ....... 19  |  Stars: ......... 54
-                                            Top repo: .... llm-router (50 ★)
-                                            Building: .... agentic + LLM infrastructure, OSS
+                                             yali@pollak ──────────────────────────────
+
+                                              OS ........ macOS · Linux · K8s everywhere
+               :+####*++~:                    Uptime .... 13 yrs in Data, ML & AI Eng.
+             =#%#***+=~~=+*=-                 Host ...... Anaplan — London, UK
+           .#%=:          .~#%~               Role ...... Director of AI Engineering
+          .#*.              .+@=              Shell ..... Vibe Coding // hands-on tech
+          **:..            ..:+@-
+         =#-:..            ..:-#*             Lang.Prog ....... Python, Java, Scala, TS/JS, Bash
+         %%~:.               ::*%-            Lang.Data ....... Spark, Airflow, Presto, Hadoop
+        :@%~:::::.       :-:-::*@=            Lang.Store ...... MongoDB, Redis, ElasticSearch
+        :@#-=~-~=+=:  .~++~--=-+@*            Cloud ........... AWS, GCP, Kubernetes, Jenkins
+        ~@=:~+=+=--~  :--=*=+~:-%+            AI/ML ........... LLMs, Agents, NLP, XGBoost, Keras
+        :*~..::..  :. :. ...:..-*:            Lang.Real ....... English, Hebrew
+        .~~:.      .. ..      .-~.
+         ~~:.     ::   :.    ..-=.           ─ Highlights ────────────────────
+         :=-:... .-+=~~=: ...:-~~             Patents ... 2x USPTO (ML segmentation & prediction)
+          =--:.:---::-::---:.:-~.             Award ..... CEO Award, FY23
+          :=-. .-~--:.:-~-:..-~-              Scale ..... 6 teams · 40+ engineers · 38M+ companies
+           ~=~:  ...::.... .~=~               Impact .... +28.5% retention on 24M users @ Viber
+           :**=~.  ....  .-=**:
+         .-~=+##+-..   .:=##+=+#=--:         ─ Contact ───────────────────────
+      :~+%@=--~*%%*+===+#%#=--~@@@@@%*~:      Email ....... yali.pollak@gmail.com
+  .~+%@@@@@~:::-~*#%%%%#*+~-::-@@@@@@@@@%*    LinkedIn .... in/yalipollak
++#@@@@@@@@@#:...:-~~=~~~~-::.:*@@@@@@@@@@@    GitHub ...... ypollak2
+@@@@@@@@@@@@%~.....::--::...-#@@@@@@@@@@@@
+@@@@@@@@@@@@@@%*~:... .  .-*@@@@@@@@@@@@@@   ─ GitHub Stats ──────────────────
+@@@@@@@@@@@@@@@@@@@%**+*#%@@@@@@@@@@@@@@@@    Repos: ....... 19  |  Stars: ......... 54
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@    Top repo: .... llm-router (50 ★)
+                                              Building: .... agentic + LLM infrastructure, OSS
 ```
 
 ### Featured projects
