@@ -28,8 +28,8 @@
 +#@@@@@@@@@#:...:-~~=~~~~-::.:*@@@@@@@@@@@    GitHub ...... ypollak2
 @@@@@@@@@@@@%~.....::--::...-#@@@@@@@@@@@@
 @@@@@@@@@@@@@@%*~:... .  .-*@@@@@@@@@@@@@@   ─ GitHub Stats ──────────────────
-@@@@@@@@@@@@@@@@@@@%**+*#%@@@@@@@@@@@@@@@@    Repos: ....... 19  |  Stars: ......... 54
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@    Top repo: .... llm-router (50 ★)
+@@@@@@@@@@@@@@@@@@@%**+*#%@@@@@@@@@@@@@@@@    Repos: ....... 19  |  Stars: ......... 72
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@    Top repo: .... llm-router (63 ★)
                                               Building: .... agentic + LLM infrastructure, OSS
 ```
 
@@ -40,7 +40,7 @@
 ### Featured projects
 - [**chuzom**](https://github.com/ypollak2/chuzom) — Cost-routing layer for AI coding agents: routes every task to the cheapest capable model (local Ollama → Codex → Claude) with live savings tracking.
 - [**loophole**](https://github.com/ypollak2/loophole) — Verifier-gated agent swarm: agents work in isolated git worktrees until a verifier command *proves* the goal is done.
-- [**llm-router**](https://github.com/ypollak2/llm-router) — Universal, cost-cutting LLM router for AI coding tools (Claude Code, Cursor, Codex, Gemini CLI, Copilot). ⭐ 50
+- [**llm-router**](https://github.com/ypollak2/llm-router) — Universal, cost-cutting LLM router for AI coding tools (Claude Code, Cursor, Codex, Gemini CLI, Copilot). Now at v12.0.0 — execution ledger, capability-aware shadow routing, budget envelopes, misroute audit. ⭐ 63
 
 ### GitHub stats
 ![Stats](https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=ypollak2&show_icons=true&theme=dark&hide_border=true&count_private=true)
