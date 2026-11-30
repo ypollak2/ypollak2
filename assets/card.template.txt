@@ -1,0 +1,29 @@
+                                              yali@pollak ─────────────────────────────────
+
+                                              Role ........ Director of AI Engineering
+               :+####*++~:                    Host ........ Anaplan · London, UK
+             =#%#***+=~~=+*=-                 Uptime ...... 13+ yrs in Data, ML & AI Eng.
+           .#%=:          .~#%~               Shell ....... vibe coding // hands-on tech
+          .#*.              .+@=              OS .......... macOS · Linux · K8s everywhere
+          **:..            ..:+@-
+         =#-:..            ..:-#*             Lang.Prog ... Python, Java, Scala, TS/JS, Bash
+         %%~:.               ::*%-            Lang.Data ... Spark, Airflow, Presto, Hadoop
+        :@%~:::::.       :-:-::*@=            Lang.Store .. MongoDB, Redis, Elasticsearch
+        :@#-=~-~=+=:  .~++~--=-+@*            Cloud ....... AWS, GCP, Kubernetes, Jenkins
+        ~@=:~+=+=--~  :--=*=+~:-%+            AI/ML ....... LLMs, agents, NLP, XGBoost, Keras
+        :*~..::..  :. :. ...:..-*:            Lang.Real ... English, Hebrew
+        .~~:.      .. ..      .-~.
+         ~~:.     ::   :.    ..-=.            ─ Highlights ─────────────────────────────────
+         :=-:... .-+=~~=: ...:-~~             Patents ..... 2x USPTO (ML segmentation & prediction)
+          =--:.:---::-::---:.:-~.             Award ....... CEO Award, FY23
+          :=-. .-~--:.:-~-:..-~-              Scale ....... 6 teams · 40+ engineers · 38M+ companies
+           ~=~:  ...::.... .~=~               Impact ...... +28.5% retention on 24M users @ Viber
+           :**=~.  ....  .-=**:
+         .-~=+##+-..   .:=##+=+#=--:          ─ GitHub · live ──────────────────────────────
+      :~+%@=--~*%%*+===+#%#=--~@@@@@%*~:      Stars ....... {stars} ★ across {repos} public repos
+  .~+%@@@@@~:::-~*#%%%%#*+~-::-@@@@@@@@@%*    Flagship .... llm-router · {top_stars} ★ · {llm_router_version}
++#@@@@@@@@@#:...:-~~=~~~~-::.:*@@@@@@@@@@@    Activity .... {contribs} contributions in {year} · {prs} PRs total
+@@@@@@@@@@@@%~.....::--::...-#@@@@@@@@@@@@    Followers ... {followers}
+@@@@@@@@@@@@@@%*~:... .  .-*@@@@@@@@@@@@@@    Refreshed ... {updated}
+@@@@@@@@@@@@@@@@@@@%**+*#%@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
